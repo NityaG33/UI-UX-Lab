@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xplore Travel Agency</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">Xplore Travel</div>
+            <ul class="nav-links">
+                <li><a href="#" onclick="showPage('home')" class="active">Home</a></li>
+                <li><a href="#" onclick="showPage('packages')">Packages</a></li>
+                <li><a href="#" onclick="showPage('booking')">Booking</a></li>
+                <li><a href="#" onclick="showPage('gallery')">Gallery</a></li>
+                <li><a href="#" onclick="showPage('about')">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Page -->
+    <div id="home" class="page active">
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Discover the World with Xplore</h1>
+                    <p>Embark on unforgettable journeys to breathtaking destinations around the globe. We create experiences that last a lifetime.</p>
+                    <a href="#" onclick="showPage('packages')" class="cta-button">Explore Packages</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="intro-section">
+            <div class="container">
+                <h2>Why Choose Xplore Travel?</h2>
+                <p>We are passionate about creating extraordinary travel experiences that go beyond the ordinary. Our expert team crafts personalized itineraries that match your dreams and budget.</p>
+                
+                <div class="features">
+                    <div class="feature">
+                        <h3>🌍 Global Destinations</h3>
+                        <p>Explore amazing destinations across all continents with our carefully curated travel packages.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>💰 Best Prices</h3>
+                        <p>Get the best value for your money with our competitive pricing and exclusive deals.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>🏨 Quality Accommodations</h3>
+                        <p>Stay in hand-picked hotels and resorts that ensure comfort and memorable experiences.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>🎯 Expert Guidance</h3>
+                        <p>Our travel experts provide personalized recommendations and 24/7 support throughout your journey.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Packages Page -->
+    <div id="packages" class="page">
+        <section class="packages-container">
+            <div class="container">
+                <h1 class="page-title">Our Travel Packages</h1>
+                <p style="text-align: center; margin-bottom: 2rem;">Choose from our carefully designed travel packages that offer the perfect blend of adventure, comfort, and value.</p>
+
+                <table class="packages-table">
+                    <thead>
+                        <tr>
+                            <th>Destination</th>
+                            <th>Duration</th>
+                            <th>Price (per person)</th>
+                            <th>Highlights</th>
+                            <th>Season</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Bali, Indonesia</strong></td>
+                            <td>7 Days / 6 Nights</td>
+                            <td class="price">$1,299</td>
+                            <td>Beaches, Temples, Cultural Tours</td>
+                            <td>Year Round</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Paris, France</strong></td>
+                            <td>5 Days / 4 Nights</td>
+                            <td class="price">$1,599</td>
+                            <td>Eiffel Tower, Louvre, Seine River</td>
+                            <td>Spring/Summer</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Tokyo, Japan</strong></td>
+                            <td>8 Days / 7 Nights</td>
+                            <td class="price">$2,199</td>
+                            <td>Modern City, Traditional Culture</td>
+                            <td>Spring/Fall</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Santorini, Greece</strong></td>
+                            <td>6 Days / 5 Nights</td>
+                            <td class="price">$1,799</td>
+                            <td>White Buildings, Blue Seas, Sunsets</td>
+                            <td>Summer</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Dubai, UAE</strong></td>
+                            <td>4 Days / 3 Nights</td>
+                            <td class="price">$999</td>
+                            <td>Luxury Shopping, Desert Safari</td>
+                            <td>Winter</td>
+                        </tr>
+                        <tr>
+                            <td><strong>New York, USA</strong></td>
+                            <td>6 Days / 5 Nights</td>
+                            <td class="price">$1,899</td>
+                            <td>Broadway, Central Park, Museums</td>
+                            <td>Fall/Spring</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Maldives</strong></td>
+                            <td>5 Days / 4 Nights</td>
+                            <td class="price">$2,599</td>
+                            <td>Overwater Villas, Snorkeling</td>
+                            <td>Year Round</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Iceland</strong></td>
+                            <td>7 Days / 6 Nights</td>
+                            <td class="price">$2,299</td>
+                            <td>Northern Lights, Waterfalls</td>
+                            <td>Winter</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+
+    <!-- Booking Page -->
+    <div id="booking" class="page">
+        <section class="booking-container">
+            <div class="container">
+                <h1 class="page-title">Book Your Dream Vacation</h1>
+                <div class="form-container">
+                    <form id="bookingForm">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="destination">Select Destination *</label>
+                            <select id="destination" name="destination" required>
+                                <option value="">Choose a destination</option>
+                                <option value="bali">Bali, Indonesia</option>
+                                <option value="paris">Paris, France</option>
+                                <option value="tokyo">Tokyo, Japan</option>
+                                <option value="santorini">Santorini, Greece</option>
+                                <option value="dubai">Dubai, UAE</option>
+                                <option value="newyork">New York, USA</option>
+                                <option value="maldives">Maldives</option>
+                                <option value="iceland">Iceland</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="package">Select Package *</label>
+                            <select id="package" name="package" required>
+                                <option value="">Choose a package</option>
+                                <option value="standard">Standard Package</option>
+                                <option value="deluxe">Deluxe Package</option>
+                                <option value="premium">Premium Package</option>
+                                <option value="luxury">Luxury Package</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="departureDate">Departure Date *</label>
+                            <input type="date" id="departureDate" name="departureDate" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="returnDate">Return Date *</label>
+                            <input type="date" id="returnDate" name="returnDate" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="travelers">Number of Travelers *</label>
+                            <select id="travelers" name="travelers" required>
+                                <option value="">Select number</option>
+                                <option value="1">1 Traveler</option>
+                                <option value="2">2 Travelers</option>
+                                <option value="3">3 Travelers</option>
+                                <option value="4">4 Travelers</option>
+                                <option value="5+">5+ Travelers</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="specialRequests">Special Requests</label>
+                            <textarea id="specialRequests" name="specialRequests" rows="4" placeholder="Any special requests or requirements..."></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Submit Booking Request</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Gallery Page -->
+    <div id="gallery" class="page">
+        <section class="gallery-container">
+            <div class="container">
+                <h1 class="page-title">Destination Gallery</h1>
+                <p style="text-align: center; margin-bottom: 2rem;">Explore stunning visuals from our featured destinations and get inspired for your next adventure.</p>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="./Photos/Thailand.jpg" alt="Bali Temple">
+                        <div class="gallery-caption">
+                            <h3>Bali, Indonesia</h3>
+                            <p>Ancient temples surrounded by lush tropical landscapes</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="./Photos/Tour-Eiffel.jpg" alt="Paris Eiffel Tower">
+                        <div class="gallery-caption">
+                            <h3>Paris, France</h3>
+                            <p>The iconic Eiffel Tower illuminated at sunset</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="./Photos/tokyo-for-digital-nomads.jpg" alt="Tokyo Skyline">
+                        <div class="gallery-caption">
+                            <h3>Tokyo, Japan</h3>
+                            <p>Modern skyscrapers blending with traditional culture</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="./Photos/santorini-greece-oia-village-blue-roof-buildings.jpg" alt="Santorini Greece">
+                        <div class="gallery-caption">
+                            <h3>Santorini, Greece</h3>
+                            <p>White-washed buildings overlooking the Aegean Sea</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="./Photos/Dubai.webp" alt="Dubai Skyline">
+                        <div class="gallery-caption">
+                            <h3>Dubai, UAE</h3>
+                            <p>Futuristic skyline rising from the desert</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="./Photos/nyc-4854718_1920.jpg" alt="New York Central Park">
+                        <div class="gallery-caption">
+                            <h3>New York, USA</h3>
+                            <p>Central Park oasis in the heart of Manhattan</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 250'><rect fill='%2300b4d8' width='400' height='250'/><ellipse fill='%23caf0f8' cx='200' cy='200' rx='150' ry='30'/><rect fill='%238b5cf6' x='150' y='180' width='100' height='20'/><circle fill='%23ffd60a' cx='100' cy='60' r='25'/><text x='200' y='230' text-anchor='middle' fill='white' font-size='16' font-family='Arial'>Maldives</text></svg>" alt="Maldives Beach">
+                        <div class="gallery-caption">
+                            <h3>Maldives</h3>
+                            <p>Crystal clear waters and overwater bungalows</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 250'><rect fill='%235d737e' width='400' height='250'/><polygon fill='%23ffffff' points='50,200 100,100 150,200'/><polygon fill='%23ffffff' points='250,200 300,80 350,200'/><path fill='%23a8dadc' d='M100,150 Q200,120 300,150 L300,200 L100,200 Z'/><text x='200' y='230' text-anchor='middle' fill='white' font-size='16' font-family='Arial'>Iceland</text></svg>" alt="Iceland Landscape">
+                        <div class="gallery-caption">
+                            <h3>Iceland</h3>
+                            <p>Dramatic landscapes with glaciers and waterfalls</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- About Page -->
+    <div id="about" class="page">
+        <section class="about-container">
+            <div class="container">
+                <h1 class="page-title">About Xplore Travel</h1>
+                
+                <div class="about-content">
+                    <div class="tips-list">
+                        <h3>Essential Travel Tips</h3>
+                        <ul>
+                            <li>Pack light and bring versatile clothing</li>
+                            <li>Keep digital copies of important documents</li>
+                            <li>Research local customs and etiquette</li>
+                            <li>Get travel insurance for peace of mind</li>
+                            <li>Notify banks about your travel plans</li>
+                            <li>Download offline maps and translation apps</li>
+                            <li>Pack a universal power adapter</li>
+                            <li>Keep emergency contacts handy</li>
+                            <li>Stay hydrated during flights</li>
+                            <li>Book accommodations in advance</li>
+                        </ul>
+                    </div>
+
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        <p><strong>Address:</strong><br>123 Travel Street<br>Adventure City, AC 12345</p>
+                        <p><strong>Phone:</strong> +1 (555) 123-4567</p>
+                        <p><strong>Email:</strong> info@Xploretravel.com</p>
+                        <p><strong>Business Hours:</strong><br>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 4:00 PM<br>Sunday: Closed</p>
+
+                        <div class="social-links">
+                            <a href="#" title="Facebook">📘</a>
+                            <a href="#" title="Instagram">📷</a>
+                            <a href="#" title="Twitter">🐦</a>
+                            <a href="#" title="YouTube">📺</a>
+                            <a href="#" title="LinkedIn">💼</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-top: 3rem; padding: 2rem; background: #f8f9fa; border-radius: 10px;">
+                    <h3 style="color: #2c5aa0; margin-bottom: 1rem;">Must-Visit Places Around the World</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+                        <div>
+                            <h4>🏛️ Historical Wonders</h4>
+                            <ul style="list-style: none; padding: 0;">
+                                <li>• Machu Picchu, Peru</li>
+                                <li>• Great Wall of China</li>
+                                <li>• Petra, Jordan</li>
+                                <li>• Angkor Wat, Cambodia</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>🏖️ Tropical Paradises</h4>
+                            <ul style="list-style: none; padding: 0;">
+                                <li>• Bora Bora, French Polynesia</li>
+                                <li>• Seychelles</li>
+                                <li>• Fiji Islands</li>
+                                <li>• Barbados, Caribbean</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>🏔️ Natural Wonders</h4>
+                            <ul style="list-style: none; padding: 0;">
+                                <li>• Northern Lights, Iceland</li>
+                                <li>• Grand Canyon, USA</li>
+                                <li>• Victoria Falls, Zambia</li>
+                                <li>• Aurora Borealis, Norway</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>🏙️ Cultural Capitals</h4>
+                            <ul style="list-style: none; padding: 0;">
+                                <li>• Rome, Italy</li>
+                                <li>• Kyoto, Japan</li>
+                                <li>• Istanbul, Turkey</li>
+                                <li>• Marrakech, Morocco</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        function showPage(pageId) {
+            // Hide all pages
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(page => {
+                page.classList.remove('active');
+            });
+
+            // Show selected page
+            document.getElementById(pageId).classList.add('active');
+
+            // Update navigation
+            const navLinks = document.querySelectorAll('.nav-links a');
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+            });
+            event.target.classList.add('active');
+        }
+
+        // Form submission handler
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            let bookingDetails = '';
+            
+            for (let [key, value] of formData.entries()) {
+                if (value) {
+                    bookingDetails += `${key}: ${value}\n`;
+                }
+            }
+            
+            alert(`Thank you for your booking request!\n\nBooking Details:\n${bookingDetails}\nWe will contact you within 24 hours to confirm your reservation.`);
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Set minimum date to today for date inputs
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById('departureDate').setAttribute('min', today);
+        document.getElementById('returnDate').setAttribute('min', today);
+
+        // Update return date minimum when departure date changes
+        document.getElementById('departureDate').addEventListener('change', function() {
+            document.getElementById('returnDate').setAttribute('min', this.value);
+        });
+    </script>
+</body>
+</html>
