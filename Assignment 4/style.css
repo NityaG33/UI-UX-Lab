@@ -1,0 +1,144 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: #f4f8fb;
+  color: #333;
+  line-height: 1.6;
+  padding: 10px;
+}
+
+/* Header with pseudo-element */
+#main-header {
+  text-align: center;
+  background: linear-gradient(135deg, #004aad, #0073e6);
+  color: white;
+  padding: 30px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  position: relative;
+}
+#main-header::after {
+  content: "✨ Don’t miss it!";
+  position: absolute;
+  bottom: 10px;
+  right: 20px;
+  font-size: 14px;
+  color: yellow;
+}
+
+/* Navbar with Flexbox */
+.nav {
+  display: flex;
+  justify-content: center;
+  background: #222;
+  list-style: none;
+}
+.nav li {
+  margin: 0 15px;
+}
+.nav a {
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+}
+.nav a:hover {
+  background: #0073e6;
+  border-radius: 5px;
+}
+
+/* Video Section */
+.video-section {
+  text-align: center;
+  margin: 20px;
+}
+
+/* Table Styling with nth-child */
+table {
+  width: 90%;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 12px;
+  border: 1px solid #ccc;
+}
+tr:nth-child(even) {
+  background: #f2f2f2;
+}
+tr:hover {
+  background: #e0f7ff;
+}
+
+/* Registration Form */
+form {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+input, select, button {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+button {
+  background: #004aad;
+  color: white;
+  cursor: pointer;
+}
+button:hover {
+  background: #0073e6;
+}
+
+/* Gallery Grid */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+  padding: 20px;
+}
+.gallery img {
+  width: 100%;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* Contact Section using Flexbox */
+.contact-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+.contact-box {
+  background: white;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 8px;
+  width: 300px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .nav {
+    flex-direction: column;
+  }
+  table, form {
+    width: 100%;
+  }
+}
