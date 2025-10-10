@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#home" class="nav-link active" data-page="home">Home</a></li>
+            <li><a href="#packages" class="nav-link" data-page="packages">Packages</a></li>
+            <li><a href="#booking" class="nav-link" data-page="booking">Book Now</a></li>
+            <li><a href="#gallery" class="nav-link" data-page="gallery">Gallery</a></li>
+            <li><a href="#contact" class="nav-link" data-page="contact">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Page -->
+    <div id="home" class="page active">
+        <div class="hero">
+            <div class="hero-content">
+                <h1>WanderLux Travel</h1>
+                <p>Your Journey Begins Here</p>
+                <button class="btn" onclick="navigateTo('packages')">Explore Packages</button>
+            </div>
+        </div>
+        <div class="container">
+            <h2>Welcome to WanderLux</h2>
+            <p>We specialize in creating unforgettable travel experiences tailored to your dreams. From exotic beaches to mountain adventures, cultural immersions to luxury escapes - we have it all!</p>
+            <div class="info-section">
+                <div class="info-card">
+                    <h3>🌍 Global Destinations</h3>
+                    <p>Explore over 50 destinations worldwide with our expertly curated packages.</p>
+                </div>
+                <div class="info-card">
+                    <h3>💎 Premium Service</h3>
+                    <p>24/7 customer support and personalized travel planning for your convenience.</p>
+                </div>
+                <div class="info-card">
+                    <h3>💰 Best Prices</h3>
+                    <p>Competitive rates with seasonal offers and flexible payment options.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Packages Page -->
+    <div id="packages" class="page">
+        <div class="container">
+            <h2>Travel Packages</h2>
+            <p>Choose from our carefully designed travel packages for your next adventure!</p>
+            <div class="table-container">
+                <table id="packagesTable">
+                    <thead>
+                        <tr>
+                            <th>Package ID</th>
+                            <th>Destination</th>
+                            <th>Duration (Days)</th>
+                            <th>Base Price ($)</th>
+                            <th>Season</th>
+                            <th>Final Price ($)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="packagesBody">
+                    </tbody>
+                </table>
+            </div>
+            <div style="margin-top: 2rem;">
+                <h3>Must-Visit Places</h3>
+                <ul class="tips-list" id="mustVisitList"></ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Page -->
+    <div id="booking" class="page">
+        <div class="container">
+            <h2>Book Your Dream Vacation</h2>
+            <div class="form-container">
+                <form id="bookingForm">
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" required>
+                        <div class="error" id="nameError">Please enter your full name</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" required>
+                        <div class="error" id="emailError">Please enter a valid email</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" required>
+                        <div class="error" id="phoneError">Please enter a valid phone number</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="package">Select Package *</label>
+                        <select id="package" required>
+                            <option value="">Choose a package...</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="checkIn">Check-in Date *</label>
+                        <input type="date" id="checkIn" required>
+                        <div class="error" id="checkInError">Please select a check-in date</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="checkOut">Check-out Date *</label>
+                        <input type="date" id="checkOut" required>
+                        <div class="error" id="checkOutError">Check-out must be after check-in</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="guests">Number of Guests *</label>
+                        <input type="number" id="guests" min="1" max="20" value="1" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="promoCode">Promo Code</label>
+                        <input type="text" id="promoCode" placeholder="Enter promo code">
+                    </div>
+                    
+                    <div class="price-display">
+                        Total Estimated Price: $<span id="totalPrice">0</span>
+                    </div>
+                    
+                    <button type="submit" class="btn" id="submitBtn">Complete Booking</button>
+                </form>
+            </div>
+            
+            <div style="margin-top: 2rem;">
+                <h3>Travel Tips</h3>
+                <ul class="tips-list">
+                    <li>📋 Check passport validity at least 6 months before expiry</li>
+                    <li>💉 Research vaccination requirements for your destination</li>
+                    <li>💳 Notify your bank about international travel plans</li>
+                    <li>📱 Download offline maps and translation apps</li>
+                    <li>🎒 Pack light and bring essentials in carry-on</li>
+                    <li>🔒 Make copies of important documents</li>
+                    <li>💰 Carry some local currency for emergencies</li>
+                    <li>🌐 Get travel insurance for peace of mind</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Page -->
+    <div id="gallery" class="page">
+        <div class="container">
+            <h2>Destination Gallery</h2>
+            <div class="gallery-controls">
+                <button class="btn" onclick="toggleGalleryView('grid')">Grid View</button>
+                <button class="btn" onclick="toggleGalleryView('list')">List View</button>
+            </div>
+            <div class="gallery" id="galleryGrid"></div>
+        </div>
+    </div>
+
+    <!-- Contact Page -->
+    <div id="contact" class="page">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="info-section">
+                <div class="info-card">
+                    <h3>Get in Touch</h3>
+                    <p><strong>Address:</strong><br>123 Travel Street, Adventure City, AC 12345</p>
+                    <p><strong>Phone:</strong><br>+1 (555) 123-4567</p>
+                    <p><strong>Email:</strong><br>info@wanderlux.com</p>
+                    <p><strong>Hours:</strong><br>Mon-Fri: 9AM - 6PM<br>Sat-Sun: 10AM - 4PM</p>
+                </div>
+                
+                <div class="info-card">
+                    <h3>About WanderLux</h3>
+                    <p>Founded in 2010, WanderLux Travel has been helping adventurers explore the world for over a decade. Our team of experienced travel consultants is dedicated to creating personalized experiences that exceed expectations.</p>
+                    <p>We believe that travel is not just about visiting places, but about creating memories that last a lifetime.</p>
+                </div>
+                
+                <div class="info-card">
+                    <h3>Follow Us</h3>
+                    <p>Stay connected for travel inspiration, tips, and exclusive deals!</p>
+                    <div class="social-links">
+                        <a href="#" title="Facebook">f</a>
+                        <a href="#" title="Twitter">t</a>
+                        <a href="#" title="Instagram">i</a>
+                        <a href="#" title="LinkedIn">in</a>
+                        <a href="#" title="YouTube">y</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal for Gallery -->
+    <div id="imageModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <img id="modalImage" src="" alt="">
+            <div class="modal-caption" id="modalCaption"></div>
+        </div>
+    </div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
